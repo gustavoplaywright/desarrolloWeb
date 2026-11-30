@@ -34,6 +34,3 @@ El proyecto está configurado para publicarse desde la raíz del repositorio en 
 
 https://gustavoplaywright.github.io/desarrolloWeb/
 
-## Versión histórica
-
-La carpeta `Practicas 2809/` se conserva intacta como copia de una versión anterior. El sitio activo y publicado es el que está en la raíz del repositorio.

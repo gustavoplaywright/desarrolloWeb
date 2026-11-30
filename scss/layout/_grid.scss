@@ -103,6 +103,12 @@ h3.menu-compu, h3.menu-comp, h3.menu-note {
   background-color: $color-hover-bg; 
 }
 
+@media (max-width: 992px) {
+  .grid-productos,
+  .grilla-especiales {
+    gap: 16px;
+  }
+}
 
 @media (min-width: 1024px) {
   .grid-container {

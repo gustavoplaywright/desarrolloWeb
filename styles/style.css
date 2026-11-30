@@ -6,6 +6,12 @@
   box-sizing: border-box;
 }
 
+@media (max-width: 768px) {
+  img {
+    max-width: 100%;
+    height: auto;
+  }
+}
 /* ===== Body ===== */
 main {
   padding-top: 120px;
@@ -188,6 +194,12 @@ h3.menu-compu, h3.menu-comp, h3.menu-note {
   background-color: #c0b9b9;
 }
 
+@media (max-width: 992px) {
+  .grid-productos,
+  .grilla-especiales {
+    gap: 16px;
+  }
+}
 @media (min-width: 1024px) {
   .grid-container {
     grid-template-columns: repeat(3, 1fr);
@@ -397,6 +409,20 @@ h3.menu-compu, h3.menu-comp, h3.menu-note {
   animation-timing-function: ease-in-out;
 }
 
+@media (max-width: 992px) {
+  .nosotros {
+    padding: 32px;
+  }
+}
+@media (max-width: 768px) {
+  .nosotros {
+    padding: 24px 16px;
+    margin-top: 8px;
+  }
+  .nosotros h2 {
+    font-size: 1.5rem;
+  }
+}
 @media (max-width: 767px) {
   .inicio,
   .medios-contacto,
@@ -404,6 +430,15 @@ h3.menu-compu, h3.menu-comp, h3.menu-note {
   .preguntas-frecuentes,
   .formulario-contacto {
     padding: 24px 16px;
+  }
+}
+@media (max-width: 480px) {
+  .nosotros {
+    padding: 16px 12px;
+  }
+  .inicio p,
+  .nosotros p {
+    font-size: 0.95rem;
   }
 }
 .boton {
@@ -439,42 +474,6 @@ h3.menu-compu, h3.menu-comp, h3.menu-note {
 @media (max-width: 767px) {
   .carousel-item img {
     height: 220px;
-  }
-}
-
-/* MEDIA QUERIES - DISEÑO RESPONSIVE */
-/* hasta 992px */
-@media (max-width: 992px) {
-  .nosotros {
-    padding: 32px;
-  }
-  .grid-productos,
-  .grilla-especiales {
-    gap: 16px;
-  }
-}
-/* tabletas y móviles */
-@media (max-width: 768px) {
-  .nosotros {
-    padding: 24px 16px;
-    margin-top: 8px;
-  }
-  .nosotros h2 {
-    font-size: 1.5rem;
-  }
-  img {
-    max-width: 100%;
-    height: auto;
-  }
-}
-/* teléfonos */
-@media (max-width: 480px) {
-  .nosotros {
-    padding: 16px 12px;
-  }
-  .inicio p,
-  .nosotros p {
-    font-size: 0.95rem;
   }
 }
 

@@ -7,7 +7,7 @@ footer {
   gap: 16px;
   padding: 16px 32px;
   color: $color-primary;
-  background: linear-gradient(to right, #080808, #bdc4c4);
+  background: linear-gradient(to right, #080808, $color-surface-dark);
 
   ul {
     display: flex;

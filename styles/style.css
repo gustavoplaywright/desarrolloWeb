@@ -1,5 +1,4 @@
 @charset "UTF-8";
-/* #ffebeb;*/
 * {
   margin: 0;
   padding: 0;
@@ -20,24 +19,32 @@ main {
 body {
   margin: 0;
   font-family: "Roboto", sans-serif;
-  font-weight: 300;
-  background: radial-gradient(circle, #4facfe, #0d1b2a);
+  font-weight: 400;
+  color: #f2f5f7;
+  background: radial-gradient(circle, #2b6f9e, #0d1b2a);
 }
 body h2 {
   margin-bottom: 32px;
+}
+
+a {
+  color: #f2f5f7;
+}
+a:hover, a:focus-visible {
+  color: #f2f5f7;
 }
 
 /* ===== El titulo de cada pagina se va a ver asi ===== */
 h1 {
   font-size: 2rem;
   font-style: oblique;
-  color: #ff0000;
+  color: #f2f5f7;
   font-family: "Archivo Black", sans-serif;
   font-weight: 400;
 }
 
 .grid-contactos-h2 {
-  color: #ff0000;
+  color: #f2f5f7;
 }
 
 header {
@@ -67,7 +74,7 @@ nav {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  background: linear-gradient(to right, #080808, #bdc4c4);
+  background: linear-gradient(to right, #080808, #33485a);
 }
 nav ul {
   display: flex;
@@ -78,7 +85,7 @@ nav ul {
   align-items: flex-end;
 }
 nav ul li a {
-  color: #ff0000;
+  color: #f2f5f7;
   text-decoration: none;
   font-family: "Archivo Black", sans-serif;
   font-weight: 400;
@@ -86,7 +93,7 @@ nav ul li a {
 
 /*Seteando el color a los botones del header*/
 .navbar-dark .navbar-nav .nav-link {
-  color: #ff0000;
+  color: #f2f5f7;
   font-family: "Archivo Black", sans-serif;
 }
 
@@ -96,8 +103,8 @@ footer {
   justify-content: space-between;
   gap: 16px;
   padding: 16px 32px;
-  color: #ff0000;
-  background: linear-gradient(to right, #080808, #bdc4c4);
+  color: #f2f5f7;
+  background: linear-gradient(to right, #080808, #33485a);
 }
 footer ul {
   display: flex;
@@ -108,7 +115,7 @@ footer ul {
   list-style: none;
 }
 footer ul li a {
-  color: #ff0000;
+  color: #f2f5f7;
   text-decoration: none;
   font-family: "Archivo Black", sans-serif;
   font-weight: 400;
@@ -127,25 +134,25 @@ footer ul li a {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
   grid-template-rows: auto;
-  color: #ff0000;
+  color: #f2f5f7;
   grid-template-areas: "titulo bienvenida bienvenida" "subt-desc subt-desc subt-desc" "comp note insu";
   /* el hover */
 }
 .grid-container:hover {
-  background-color: #c0b9b9;
+  background-color: #263746;
 }
 .grid-container .titulo {
   grid-area: titulo;
-  color: #030000;
+  color: #f2f5f7;
   justify-items: center;
 }
 .grid-container .subtitulo {
   grid-area: subtitulo;
-  color: #030000;
+  color: #f2f5f7;
 }
 .grid-container .subt-desc {
   grid-area: subt-desc;
-  color: #030000;
+  color: #f2f5f7;
   text-align: center;
   margin-bottom: 32px;
 }
@@ -185,13 +192,13 @@ h3.menu-compu, h3.menu-comp, h3.menu-note {
 .grid-contactos {
   display: block;
   padding: 32px;
-  border: 1px solid #ff0000;
+  border: 1px solid #f2f5f7;
   margin-bottom: 32px;
   margin-top: 32px;
 }
 
 .grid-contactos:hover {
-  background-color: #c0b9b9;
+  background-color: #263746;
 }
 
 @media (max-width: 992px) {
@@ -259,15 +266,15 @@ h3.menu-compu, h3.menu-comp, h3.menu-note {
   margin-top: 16px;
   padding: 64px 96px;
   text-align: justify;
-  color: #ff0000;
+  color: #f2f5f7;
   margin-bottom: 2rem;
   transition: background-color 0.3s ease;
 }
 .nosotros p {
-  color: #ff0000;
+  color: #f2f5f7;
 }
 .nosotros h2 {
-  color: #ff0000;
+  color: #f2f5f7;
   text-align: center;
 }
 .nosotros h3 {
@@ -286,7 +293,7 @@ h3.menu-compu, h3.menu-comp, h3.menu-note {
 .formulario-contacto {
   padding: 64px 32px;
   text-align: justify;
-  color: #ff0000;
+  color: #f2f5f7;
   margin-bottom: 2rem;
 }
 
@@ -309,7 +316,7 @@ h3.menu-compu, h3.menu-comp, h3.menu-note {
 }
 
 .formulario-contacto {
-  border: 1px solid #ff0000;
+  border: 1px solid #f2f5f7;
 }
 
 .imagenesIndex {
@@ -338,7 +345,7 @@ h3.menu-compu, h3.menu-comp, h3.menu-note {
 .redes-sociales h2 {
   font-size: 1.5rem;
   font-style: oblique;
-  color: #ff0000;
+  color: #f2f5f7;
   font-family: "Archivo Black", sans-serif;
   font-weight: 400;
   text-align: justify;
@@ -347,13 +354,13 @@ h3.menu-compu, h3.menu-comp, h3.menu-note {
 
 .redes-sociales p {
   text-align: justify;
-  color: #ff0000;
+  color: #f2f5f7;
   margin-bottom: 16px;
 }
 
 .preguntas:hover {
   padding: 16px;
-  background-color: #c0b9b9;
+  background-color: #263746;
 }
 
 .preguntas p {
@@ -373,7 +380,7 @@ h3.menu-compu, h3.menu-comp, h3.menu-note {
   font-size: 1.2rem;
 }*/
 .formulario-contacto {
-  border: 1px solid #ff0000;
+  border: 1px solid #f2f5f7;
 }
 
 /*KEYFRAMES*/
@@ -442,7 +449,8 @@ h3.menu-compu, h3.menu-comp, h3.menu-note {
   }
 }
 .boton {
-  background-color: #ff0000;
+  background-color: #f2f5f7;
+  color: #0d1b2a;
   margin-bottom: 2rem;
 }
 
@@ -453,7 +461,7 @@ h3.menu-compu, h3.menu-comp, h3.menu-note {
   border-radius: 8px;
 }
 .contacto-card:hover, .redes-card:hover {
-  background-color: #c0b9b9;
+  background-color: #263746;
 }
 .contacto-card, .redes-card {
   animation-name: shake;
@@ -462,7 +470,7 @@ h3.menu-compu, h3.menu-comp, h3.menu-note {
   animation-timing-function: ease-in-out;
 }
 .contacto-card:hover, .redes-card:hover {
-  background-color: #c0b9b9;
+  background-color: #263746;
   transform: scale(1.05);
 }
 

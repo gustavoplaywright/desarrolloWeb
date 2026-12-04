@@ -20,14 +20,14 @@
 
 .titulo {
   grid-area: titulo;
-  color: $color-text-dark;
+  color: $color-primary;
   justify-items: center;
 
 }
 
 .subtitulo {
   grid-area: subtitulo;
-  color: $color-text-dark;
+  color: $color-primary;
 
 
 
@@ -35,7 +35,7 @@
 
 .subt-desc {
   grid-area: subt-desc;
-  color: $color-text-dark;
+  color: $color-primary;
   text-align: center;
   margin-bottom: 32px;
 

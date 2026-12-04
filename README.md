@@ -34,3 +34,5 @@ El proyecto está configurado para publicarse desde la raíz del repositorio en 
 
 https://gustavoplaywright.github.io/desarrolloWeb/
 
+Sitio publicado en Netlify: https://techsoluciones-coderhouse.netlify.app/
+
